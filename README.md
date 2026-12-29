@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # Stellar Receipt Diff
 
 **One hash can pay two recipients.** Match a classic or Soroban Stellar payment to its actual recipient balance change, even when several recipients share a fee-bumped transaction hash or two issuers share an asset code.
